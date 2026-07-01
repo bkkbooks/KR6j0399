@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0399/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂經瑜伽文殊師利菩薩供養儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1175.xml
+    old_id: T20n1175
+hash: sha256:380f3ee886a17ad4de950b9216ded7e0f95b5e8d389c1ade533836eec3bb2ea6

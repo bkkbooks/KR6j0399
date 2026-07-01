@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0399/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0399/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂經瑜伽文殊師利菩薩供養儀軌
+  identifiers:
+    krp: KR6j0399
+    cbeta: T20n1175
+    cbeta_old_id: T20n1175
+    authorityid: CA0001648
+    json_key: T1175
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1175.xml
+    old_id: T20n1175
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0399_000-T.yaml, hash: 'sha256:380f3ee886a17ad4de950b9216ded7e0f95b5e8d389c1ade533836eec3bb2ea6'}
+  - {seq: 1, filename: KR6j0399_001-T.yaml, hash: 'sha256:753750fa3c9ccd38d452cd24cfbb5e5bfcda6506f861c9fd3d895c312dfd6429'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0399_000-T.markers.yaml, hash: 'sha256:411228a291e91a871b28ee737b96f13047057bf44e68f5e08eb02fef8550e63a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0399_001-T.markers.yaml, hash: 'sha256:cfbbb623fe380b1c89af24337c4405d771f79b1d4893cb9e5c7bf3d3e532bca1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0399_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7535
+  label: '金剛頂經瑜伽文殊師利菩薩
+
+    供養儀軌一卷'
+  type: juan
+  level: 1
+hash: sha256:c3c80109c3a7c0c9810f9b794adc501dc95fb09e289066a2818bd7cc2563aaf9
