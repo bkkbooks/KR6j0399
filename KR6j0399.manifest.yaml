@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0399_000.yaml, hash: 'sha256:380f3ee886a17ad4de950b9216ded7e0f95b5e8d389c1ade533836eec3bb2ea6'}
-  - {seq: 1, filename: KR6j0399_001.yaml, hash: 'sha256:acf93bf769c3c60de59ef7c995e4efbf83c59a08691356f30a2b806af7eedd39'}
+  - {seq: 1, filename: KR6j0399_001.yaml, hash: 'sha256:753750fa3c9ccd38d452cd24cfbb5e5bfcda6506f861c9fd3d895c312dfd6429'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0399_001.markers.yaml, hash: 'sha256:8d5c5cafb7f057b3f8b6ac70aeb01e7c91ccf8fc8de89a05e7430e076be8046f'}
+  - {seq: 0, role: markers, filename: assets/KR6j0399_000.markers.yaml, hash: 'sha256:18e72c0efce0e66323311cdb7f593016af7b252697179f4a7c369cdc1d884da7'}
+  - {seq: 1, role: markers, filename: assets/KR6j0399_001.markers.yaml, hash: 'sha256:53e3b7df1f26ba5f9340d9bc6c3ad3cc6e1d739dcb6886c3ed326ce1d31d1527'}
 table_of_contents:
 - ref:
     seq: 1
@@ -44,7 +45,4 @@ table_of_contents:
     供養儀軌一卷'
   type: juan
   level: 1
-hash: sha256:d217c5a0924378c0a29e21e39e7809199d7c324afa270af4410aa5797d3483de
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d3b115c3f21c926aa5a7a2e7aecf4a5167e93aa92ec7c4e8ad361b6ac92beea7
