@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0399/v1
 canonical_location: https://kanripo.org/bkk/KR6j0399/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛頂經瑜伽文殊師利菩薩供養儀軌
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0399_000.yaml, hash: 'sha256:380f3ee886a17ad4de950b9216ded7e0f95b5e8d389c1ade533836eec3bb2ea6'}
-  - {seq: 1, filename: KR6j0399_001.yaml, hash: 'sha256:753750fa3c9ccd38d452cd24cfbb5e5bfcda6506f861c9fd3d895c312dfd6429'}
+  - {seq: 1, filename: KR6j0399_001.yaml, hash: 'sha256:f7cc770323ecccfc4b95e6f29b42aae88ff44556c293a6a2e7d50191fae8d249'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0399_000.markers.yaml, hash: 'sha256:18e72c0efce0e66323311cdb7f593016af7b252697179f4a7c369cdc1d884da7'}
-  - {seq: 1, role: markers, filename: assets/KR6j0399_001.markers.yaml, hash: 'sha256:53e3b7df1f26ba5f9340d9bc6c3ad3cc6e1d739dcb6886c3ed326ce1d31d1527'}
+  - {seq: 1, role: markers, filename: assets/KR6j0399_001.markers.yaml, hash: 'sha256:2b56edd419f85e07088ea17b166167f2e16e885ffc4d1dd657e554150ff8e082'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,4 +45,7 @@ table_of_contents:
     供養儀軌一卷'
   type: juan
   level: 1
-hash: sha256:d3b115c3f21c926aa5a7a2e7aecf4a5167e93aa92ec7c4e8ad361b6ac92beea7
+hash: sha256:ed92e09dc3d0205a6970aea28f508e06050e5aacacf7670002364f37c14c228b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
